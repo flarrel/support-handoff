@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Handoff</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="frame top">
+      <h1>Support Handoff</h1>
+      <span id="router"></span>
+    </div>
+  </header>
+  <main class="frame">
+    <section aria-labelledby="intake-title">
+      <h2 id="intake-title">New request</h2>
+      <form id="intake">
+        <label for="resource">Affected resource</label>
+        <input id="resource" name="resource" maxlength="180" placeholder="Mailbox, file, account, or office">
+        <label for="details">What happened?</label>
+        <textarea id="details" name="details" maxlength="3000" rows="5"></textarea>
+        <label for="locale">Draft language</label>
+        <select name="locale" id="locale">
+          <option value="en">English</option>
+          <option value="id">Bahasa Indonesia</option>
+        </select>
+        <label for="runbook">Import a runbook (optional)</label>
+        <input type="file" name="runbook" id="runbook" accept=".json,application/json">
+        <button type="submit">Prepare handoff</button>
+      </form>
+      <p id="feedback" aria-live="polite"></p>
+    </section>
+    <section aria-labelledby="queue-title">
+      <h2 id="queue-title">Review queue</h2>
+      <div id="queue"></div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #17302c;
+  background: #f5f6f1;
+  line-height: 1.55;
+  --line: #ced8ce;
+  --green: #174e42;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #112d28; color: #f5f6f1; }
+.frame { width: min(1100px, 100% - 40px); margin-inline: auto; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 21px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(1.3rem, 3vw, 1.8rem); }
+#router { font-size: .85rem; color: #b9d9cb; }
+main { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 34px; padding-block: 34px; }
+section { min-width: 0; }
+h2 { font-size: 1.15rem; margin-bottom: 15px; }
+form, article, .empty { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+form { display: grid; gap: 8px; }
+label { font-size: .88rem; font-weight: 600; }
+input, textarea, select, button { font: inherit; }
+input, textarea, select {
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #8fa499;
+  border-radius: 4px;
+  background: #fff;
+  color: inherit;
+}
+textarea { resize: vertical; }
+button { background: var(--green); color: #fff; border: 1px solid var(--green); border-radius: 4px; padding: 8px 13px; cursor: pointer; }
+button:disabled { opacity: .65; cursor: wait; }
+button.secondary { background: #fff; color: var(--green); }
+:focus-visible { outline: 3px solid #4484a5; outline-offset: 2px; }
+#feedback { min-height: 1.5em; margin-top: 12px; font-size: .9rem; }
+#queue { display: grid; gap: 14px; }
+.meta, .actions { display: flex; align-items: start; flex-wrap: wrap; gap: 8px; }
+.meta { justify-content: space-between; }
+h3, .details, blockquote { overflow-wrap: anywhere; white-space: pre-wrap; }
+h3 { font-size: 1rem; }
+.status { background: #e6eee8; padding: 2px 8px; border-radius: 4px; font-size: .8rem; }
+.status.needs_details, .status.returned { background: #f7edcf; }
+.details, .route { margin-top: 10px; }
+.route, .source-title { font-weight: 600; }
+.source-title { margin-top: 8px; font-size: .85rem; }
+blockquote { margin: 4px 0 13px; border-left: 2px solid #8aac9b; padding-left: 10px; }
+@media (max-width: 730px) {
+  main { grid-template-columns: 1fr; gap: 20px; padding-block: 20px; }
+}
