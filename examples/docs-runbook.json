@@ -1,0 +1,5 @@
+{
+  "route": "mail",
+  "title": "Shared inbox pilot runbook",
+  "text": "Ask for the mailbox address and the time of the last missing message. Check whether internal and external senders are affected. Assign the handoff to the mailbox owner with the delivery symptom."
+}

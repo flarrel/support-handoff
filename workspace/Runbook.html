@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base target="_top">
+  <style>
+    body { font: 14px system-ui, sans-serif; padding: 12px; color: #17302c; }
+    textarea { width: 100%; box-sizing: border-box; margin: 9px 0; }
+  </style>
+</head>
+<body>
+  <label for="data">Save the JSON and import it in Support Handoff.</label>
+  <textarea id="data" rows="10" readonly><?= payload ?></textarea>
+  <button id="save" type="button">Download JSON</button>
+  <script>
+    const data = document.querySelector("#data");
+    document.querySelector("#save").addEventListener("click", () => {
+      const url = URL.createObjectURL(new Blob([data.value], {type: "application/json"}));
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "runbook.json";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+  </script>
+</body>
+</html>
