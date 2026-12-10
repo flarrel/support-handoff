@@ -98,7 +98,7 @@ form.addEventListener("submit", async event => {
     const {resource, details, locale, runbook} = Object.fromEntries(new FormData(form));
     const payload = {resource, details, locale};
     if (runbook.size) {
-      if (runbook.size > 14000) throw new Error("Choose a smaller runbook (under 14 KB).");
+      if (runbook.size > 25000) throw new Error("Choose a smaller runbook (under 25 KB).");
       try {
         payload.runbook = JSON.parse(await runbook.text());
       } catch {

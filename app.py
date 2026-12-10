@@ -12,7 +12,7 @@ from workflow import EXAMPLES, GeminiRouter, Router, normalize, prepare
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DB = ROOT.parent / "internal" / "runtime" / "handoffs.sqlite3"
-MAX_BODY = 16_384
+MAX_BODY = 50_000
 ASSETS = {
     "/": ("index.html", "text/html"),
     "/app.js": ("app.js", "text/javascript"),

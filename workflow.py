@@ -108,7 +108,7 @@ def normalize(payload):
         raise ValueError("Enter a resource or support request.")
     runbook = payload.get("runbook")
     if runbook is not None:
-        if not isinstance(runbook, dict) or runbook.get("route") not in KEYWORDS:
+        if not isinstance(runbook, dict) or runbook.get("route") not in tuple(KEYWORDS):
             raise ValueError("Runbook must use a supported route.")
         for key, limit in (("title", 180), ("text", MAX_RUNBOOK)):
             value = runbook.get(key)
