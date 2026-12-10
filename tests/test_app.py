@@ -9,14 +9,15 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from unittest.mock import patch
 
-from app import handler_for
+from app import DEFAULT_DB, handler_for
 from store import Queue
 from workflow import EXAMPLES, GeminiRouter, Router
 
 
 class AppTests(unittest.TestCase):
     def setUp(self):
-        temp = TemporaryDirectory(dir=Path(__file__).resolve().parents[2] / "internal" / "runtime")
+        DEFAULT_DB.parent.mkdir(parents=True, exist_ok=True)
+        temp = TemporaryDirectory(dir=DEFAULT_DB.parent)
         self.addCleanup(temp.cleanup)
         runbooks = json.loads((EXAMPLES / "runbooks.json").read_text())
         queue = Queue(Path(temp.name) / "test.sqlite3")
@@ -38,10 +39,9 @@ class AppTests(unittest.TestCase):
             return json.load(response)
 
     def test_page_loads_with_assets(self):
-        for path, phrase in (("/", "New request"), ("/app.js", "Prepare"), ("/style.css", "grid-template-columns")):
+        for path, phrase in (("/", "New request"), ("/app.js", "handoffs"), ("/style.css", "grid-template-columns")):
             with urlopen(self.url + path, timeout=5) as response:
-                expected = "handoffs" if path == "/app.js" else phrase
-                self.assertIn(expected, response.read().decode())
+                self.assertIn(phrase, response.read().decode())
 
     def test_concurrent_submission_and_review(self):
         with ThreadPoolExecutor(5) as workers:
