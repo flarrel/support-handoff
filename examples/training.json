@@ -1,0 +1,42 @@
+{
+  "drive": [
+    "drive shared folder access owner permission viewer editor",
+    "google drive link cannot open document request access",
+    "file folder permission sharing owner upload download",
+    "akses drive folder dibatasi minta izin pemilik dokumen",
+    "berkas google drive tidak bisa dibuka tautan akses",
+    "folder bersama hak akses editor viewer drive",
+    "shared drive documents file membership access",
+    "izin berbagi file drive dari pemilik folder"
+  ],
+  "mail": [
+    "shared mailbox delegate access inbox email group",
+    "mailbox incoming mail delivery missing message",
+    "gmail group alias mailbox routing messages bounce",
+    "email kotak surat bersama delegasi akses",
+    "pesan masuk tidak terkirim ke email grup",
+    "alamat email bersama alias gmail tidak menerima pesan",
+    "shared inbox email mailbox delivery forwarding",
+    "kotak masuk email tim pesan gagal terkirim"
+  ],
+  "onboarding": [
+    "new hire onboarding new starter employee account start date",
+    "provision account new user welcome checklist",
+    "new employee workspace setup team groups first day",
+    "karyawan baru aktivasi akun tanggal mulai onboarding",
+    "buat akun pegawai baru checklist akses awal",
+    "pegawai baru masuk kerja akun baru orientasi",
+    "new starter create workspace account onboarding",
+    "orientasi karyawan baru setup akun hari pertama"
+  ],
+  "network": [
+    "office internet network outage connection wifi offline slow",
+    "connectivity router packet loss network down",
+    "unable connect office wifi vpn unstable connection",
+    "internet kantor putus jaringan lambat wifi",
+    "koneksi kantor terputus semua pengguna router mati",
+    "jaringan wifi kantor tidak stabil gangguan internet",
+    "office internet connectivity wifi down",
+    "vpn terputus jaringan kantor akses koneksi"
+  ]
+}

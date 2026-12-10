@@ -1,0 +1,6 @@
+{
+  "drive": {"title": "Drive access", "text": "Confirm the file or shared drive and check its owner. Ask the owner to review the requested access. Record the current permission and the requested permission."},
+  "mail": {"title": "Shared mailbox", "text": "Confirm the mailbox address and whether the request is for access or delivery. Check delegated access or group membership. Record the symptom and the requested change."},
+  "onboarding": {"title": "Account onboarding", "text": "Confirm the account and start date. Ask the team lead to confirm the required groups. Assign the onboarding checklist to an administrator for review."},
+  "network": {"title": "Connectivity", "text": "Confirm the affected office or network and when the issue started. Record which users are affected. Check the status dashboard and hand off the incident to network support."}
+}
