@@ -24,15 +24,15 @@ The local classifier learns word frequencies from 32 labeled examples. It choose
 
 The Google Docs exporter lets a team supply its own runbook without giving the local app access to Drive. The optional Google Cloud Gemini adapter can choose a route in place of the local classifier. See [team setup](docs/team-setup.md) for both integrations.
 
-## Verify and demo
+## Tests and routing results
 
 ```sh
 python3 -B -m unittest discover -s tests
 python3 -B evaluate.py
 ```
 
-On 30 fictional cases kept out of training, the local classifier got 28 expected outcomes and the keyword baseline got 16. The local classifier asked for more information on all six ambiguous cases, plus two cases with expected routes. Every routed draft used the matching runbook. The comparison measures the included examples. The integration tests exercise review decisions, simultaneous submissions, and a simulated Gemini response.
+On the 30 sample requests held out from training, the local classifier matched 28 expected outcomes. Keyword routing matched 16. The classifier asked for details on all six ambiguous requests and on two requests with expected routes. Every routed draft quoted the matching runbook. The tests cover review decisions and simultaneous submissions. The Gemini adapter test uses a stubbed API response.
 
 - [Quick guide in English and Bahasa Indonesia](docs/quick-guide.md)
 - [Google Docs and Google Cloud setup](docs/team-setup.md)
-- [Five-minute demo in English and Bahasa Indonesia](docs/demo.md)
+- [Shared mailbox walkthrough in English and Bahasa Indonesia](docs/demo.md)

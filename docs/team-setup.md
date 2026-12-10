@@ -8,11 +8,11 @@
 4. Download the JSON. If downloads are unavailable, copy the text shown in the dialog and save it as a JSON file. In Support Handoff, choose it under **Import a runbook** and submit a matching request.
 5. Check that the card says **Imported runbook**, shows the right title, and quotes the instructions you exported.
 
-For a local run, import [docs-runbook.json](../examples/docs-runbook.json) and use the mailbox example. To try Gemini in Docs with an account that includes it, ask it for a checklist for a fictional mailbox delivery issue. Review the checklist in Docs before exporting it.
+Import the [sample runbook](../examples/docs-runbook.json) to try the mailbox workflow locally. If your Workspace account includes Gemini in Docs, you can use it to draft a mailbox troubleshooting checklist. Review the checklist in Docs before exporting it.
 
 ## Google Cloud
 
-The app starts in local mode. For a live test, use an approved Google Cloud project with a Gemini express-mode key and a supported model. Check the project’s billing status and quota first. Keep the key in the shell environment and use a fictional request.
+The app starts in local mode. For a live test, use an approved Google Cloud project with a Gemini express-mode key and a supported model. Check the project’s billing status and quota first. Keep the key in the shell environment and use a sample request to check the connection.
 
 ```sh
 python3 -B app.py --gemini --port 8000
